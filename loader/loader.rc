@@ -1,0 +1,4 @@
+#include "../src/ui/resource.h"
+
+IDR_FONT_INTER_REGULAR RCDATA "../resources/fonts/Inter-Regular.ttf"
+IDR_FONT_INTER_MEDIUM RCDATA "../resources/fonts/Inter-Medium.ttf"
